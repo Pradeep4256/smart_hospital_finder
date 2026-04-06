@@ -1,4 +1,4 @@
-# Smart Hospital Finder
+#HealMap
 
 A Flutter app designed to help village people find nearby hospitals, understand hospital specializations, and learn about government schemes they accept.
 
